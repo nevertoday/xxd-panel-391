@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 391"
+  short_description: "三画图标：把照片主体画成几何断线、实心剪影和手绘单线三种图标"
+  default_prompt: "Use $xxd-panel-391 to turn my photo into Three-Draw Icons artwork."

@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 391｜Three-Draw Icon Sheet: keeps the photograph in the upper half and turns its clearest subject into a compact icon study below: three equally sized versions share the same identifying features, stacked on the centre line with generous cool-white space around them. The first is built from broken straight geometric strokes, the second is a solid flat silhouette, and the third is a wavering hand-drawn single line; one saturated spot colour, drawn from the photo, carries all three. Rotated exhibition-note lettering runs vertically along both side edges, naming a concrete object or action in any language, with Chinese in simplified characters. The result is fresh, rational and playful, with no added decoration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-391 or asks for three icon drawing methods, a single-colour icon study or a clean icon guideline sheet from a photo.",
+  "short_description": "三画图标：把照片主体画成几何断线、实心剪影和手绘单线三种图标",
+  "zh-CN": {
+    "name": "三画图标",
+    "tagline": "把照片主体化成三种画法并列的单色图标组。",
+    "look": "上半保留照片的真实摄影样貌，下半换成冷白底，只取其中最清楚的主体。主体被画成三个大小相同、识别特征一致的图标：断续直线组成的几何构造、实心平涂剪影和颤动的手绘单线，沿中轴等距竖排；照片里最醒目的颜色被提纯为唯一专色，留白远多于图形。左右边缘各有两行旋转的小字，像图标规范页边栏的展签注释，标题取自照片里的具体物件或动作，文字可用任何语言，中文为简体，不写感悟。",
+    "traits": [
+      "三种图标画法",
+      "断续直线几何构成",
+      "实心剪影与手绘单线",
+      "单一饱和专色",
+      "冷白底与大留白"
+    ],
+    "good": [
+      "轮廓清楚的单一主体，如猫、鱼、郁金香或纸船",
+      "形状明确的日常物件，如玻璃杯、雨伞或自行车",
+      "动作容易辨认的人物，如跳跃或撑伞的人"
+    ],
+    "poor": [
+      "主体太多或彼此重叠、难以提炼成单个图标的照片",
+      "需要保留复杂场景、细节或原有背景文字的照片",
+      "要求多色插画、装饰图案或照片以外新增内容的需求"
+    ]
+  },
+  "en": {
+    "name": "Three-Draw Icons",
+    "tagline": "Turns the photo’s subject into a single-colour set of three contrasting icon drawings.",
+    "look": "The upper half keeps the photo’s true photographic look; below it, a cool white field isolates the clearest subject. Three equally sized icons share the same identifying features and stack at even intervals on the centre line: a construction of broken straight geometric strokes, a solid flat-filled silhouette, and a wavering hand-drawn single line. The photo’s most striking hue is purified into one saturated spot colour, with far more empty space than drawing. Two rotated lines of small exhibition-note lettering run vertically along each side edge, like margin labels on an icon guideline sheet; each title names a concrete object or action from the photo, in any language, with Chinese in simplified characters, and no sentimental lines.",
+    "traits": [
+      "Three icon drawing methods",
+      "Broken straight-line geometry",
+      "Solid silhouette and hand-drawn line",
+      "Single saturated spot colour",
+      "Cool white ground and open space"
+    ],
+    "good": [
+      "A single subject with a clear outline, such as a cat, fish, tulip or paper boat",
+      "Everyday objects with a distinct shape, such as a glass, umbrella or bicycle",
+      "A person doing a readable action, such as jumping or holding an umbrella"
+    ],
+    "poor": [
+      "Photos with many overlapping subjects that cannot be reduced to one clear icon",
+      "Photos that depend on a complex setting, fine detail or background lettering",
+      "Requests for multicolour illustration, added ornament or content beyond the photo"
+    ]
+  },
+  "ja": {
+    "name": "三つの描き分けアイコン",
+    "tagline": "写真の主体を、描き方の異なる三つの単色アイコンにまとめます。",
+    "look": "上半分には写真らしい姿を残し、下半分は冷たい白の地にして、写真の中から最も明確な主体を取り出します。同じ識別要素を持つ同じ大きさのアイコンを、中心軸に沿って等間隔に配置します。描き方は、途切れた直線による幾何学的な構成、塗りつぶしたシルエット、揺らぎのある手描きの一本線の三つです。写真で最も目を引く色を鮮やかな一色に整え、図形より余白を大きく取ります。左右の端には、アイコン規範書の欄外注記のような小さな文字を二列ずつ縦に回転して置き、写真にある具体的な物や動作を題にします。文字の言語は自由で、中国語を使う場合は簡体字です。感傷的な文は入れません。",
+    "traits": [
+      "三つのアイコン表現",
+      "途切れた直線の幾何構成",
+      "塗りのシルエットと手描き線",
+      "鮮やかな単色",
+      "冷白の地と広い余白"
+    ],
+    "good": [
+      "猫、魚、チューリップ、紙の船など輪郭の明確な一つの主体",
+      "グラス、傘、自転車など形がはっきりした日用品",
+      "跳ぶ人や傘を差す人など、動作が読み取りやすい人物"
+    ],
+    "poor": [
+      "主体が多く重なり、一つのアイコンにまとめにくい写真",
+      "複雑な背景や細部、背景の文字を残す必要がある写真",
+      "多色のイラストや装飾、写真にない要素を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "세 가지 아이콘화",
+    "tagline": "사진의 주체를 서로 다른 세 가지 방식의 단색 아이콘으로 옮깁니다.",
+    "look": "위쪽 절반에는 사진의 실제 모습을 남기고, 아래쪽은 차가운 흰 바탕으로 정리해 가장 뚜렷한 주체만 뽑아냅니다. 같은 식별 특징을 지닌 같은 크기의 아이콘 세 개를 중심축을 따라 일정한 간격으로 세로 배치합니다. 끊긴 직선으로 만든 기하학적 구성, 단색으로 채운 실루엣, 흔들리는 손그림 한 줄이 차례로 놓입니다. 사진에서 가장 눈에 띄는 색을 선명한 한 가지 포인트 색으로 다듬고, 그림보다 빈 공간을 훨씬 넓게 둡니다. 양쪽 가장자리에는 아이콘 가이드의 여백 주석처럼 작은 글씨 두 줄씩을 세로 방향으로 돌려 배치하고, 사진 속 구체적인 사물이나 동작을 제목으로 씁니다. 글은 어떤 언어로든 쓸 수 있으며 중국어는 간체자로 씁니다. 감상적인 문구는 넣지 않습니다.",
+    "traits": [
+      "세 가지 아이콘 표현",
+      "끊긴 직선의 기하 구성",
+      "채운 실루엣과 손그림 선",
+      "선명한 한 가지 포인트 색",
+      "차가운 흰 바탕과 넓은 여백"
+    ],
+    "good": [
+      "고양이, 물고기, 튤립, 종이배처럼 윤곽이 뚜렷한 단일 주체",
+      "유리잔, 우산, 자전거처럼 형태가 분명한 생활용품",
+      "뛰거나 우산을 든 사람처럼 동작이 잘 읽히는 인물"
+    ],
+    "poor": [
+      "주체가 많거나 서로 겹쳐 하나의 아이콘으로 줄이기 어려운 사진",
+      "복잡한 배경이나 세부, 배경 글자를 보존해야 하는 사진",
+      "다색 삽화나 장식, 사진에 없는 요소를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "أيقونة بثلاثة أساليب",
+    "tagline": "يحوّل موضوع الصورة إلى مجموعة أيقونات بلون واحد، مرسومة بثلاث طرق مختلفة.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي للصورة، بينما يصبح النصف السفلي مساحة بيضاء باردة تُبرز أوضح عنصر فيها. تظهر ثلاثة رموز متساوية الحجم، تتشارك السمات التي تجعل العنصر معروفاً، وتُرتّب على محور الوسط بمسافات متساوية: تركيب هندسي من خطوط مستقيمة متقطعة، وظل مصمت بلون موحّد، وخط يدوي واحد متعرّج. يُصفّى اللون الأشد لفتاً في الصورة إلى لون موضعي واحد مشبع، وتظل المساحة الخالية أوسع بكثير من الرسوم. على الحافتين سطران صغيران من الكتابة المدارة عمودياً، مثل ملاحظات بطاقات التصنيف في دليل للأيقونات؛ وتسمّي العناوين شيئاً أو فعلاً محدداً في الصورة، بأي لغة، مع كتابة الصينية بالأحرف المبسطة. لا تظهر عبارات وجدانية.",
+    "traits": [
+      "ثلاثة أساليب لرسم الأيقونة",
+      "هندسة بخطوط مستقيمة متقطعة",
+      "ظل مصمت وخط يدوي",
+      "لون موضعي مشبع واحد",
+      "أرضية بيضاء باردة ومساحة واسعة"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط مثل قطة أو سمكة أو زهرة توليب أو قارب ورقي",
+      "أشياء يومية ذات شكل مميز مثل كأس أو مظلة أو دراجة",
+      "شخص يؤدي حركة واضحة مثل القفز أو حمل مظلة"
+    ],
+    "poor": [
+      "صور تضم عناصر كثيرة متداخلة يصعب اختزالها إلى أيقونة واحدة واضحة",
+      "صور تعتمد على خلفية معقدة أو تفاصيل دقيقة أو كتابة في الخلفية",
+      "طلبات رسوم متعددة الألوان أو زخارف أو عناصر غير موجودة في الصورة"
+    ]
+  }
+}
